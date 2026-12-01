@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated.** The signals moved into [`@monstermann/stdlib`](https://github.com/MichaelOstermann/stdlib) (`Signal`, `Memo`, `Effect`), the React integration into `@monstermann/stdlib-react`, the transform into `@monstermann/stdlib-transform`, and the modals into `Dialogs` and `Modals` of `@monstermann/stdlib-react`. This repository is archived.
+
 <div align="center">
 
 <h1>signals</h1>
